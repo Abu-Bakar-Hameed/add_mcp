@@ -1,0 +1,13 @@
+[project]
+name = "civic-mcp-server"
+version = "0.1.0"
+description = "MCP server for AI Smart Civic Services"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=2.3.0rc1",
+    "uvicorn>=0.52.1",
+]
+
+[tool.uv]
+package = false
